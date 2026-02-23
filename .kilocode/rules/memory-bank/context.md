@@ -85,3 +85,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-02-23 | Added Kooki & Kriti college love story page with styled narrative, dialogue, and character cards |
