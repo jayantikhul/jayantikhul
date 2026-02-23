@@ -185,6 +185,113 @@ export default function Home() {
             </div>
           </section>
 
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-purple-200 to-transparent" />
+            <span className="text-purple-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-purple-200 to-transparent" />
+          </div>
+
+          {/* Scene 7 — The Proposal */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">💍</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                The Question
+              </h2>
+            </div>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              A year later, one evening on Kriti&rsquo;s birthday, the doorbell suddenly rang.
+              As soon as she opened the door, Kooki was there — a red rose in his hand.
+            </p>
+
+            {/* Proposal dialogue */}
+            <div className="bg-rose-50 rounded-2xl p-6 border border-rose-100 space-y-4">
+              <div className="flex items-start gap-3">
+                <span className="text-rose-400 font-bold text-sm mt-1">Kooki</span>
+                <p className="text-gray-600 italic">
+                  &ldquo;Will you marry me?&rdquo;
+                </p>
+              </div>
+              <div className="flex items-start gap-3">
+                <span className="text-purple-400 font-bold text-sm mt-1">Kriti</span>
+                <p className="text-gray-600 italic">
+                  &ldquo;Yes.&rdquo; 💍
+                </p>
+              </div>
+              <p className="text-gray-500 text-sm text-center pt-1">
+                — Kriti&rsquo;s eyes welled up. She just said, &ldquo;Yes.&rdquo;
+              </p>
+            </div>
+          </section>
+
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+            <span className="text-rose-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+          </div>
+
+          {/* Scene 8 — Married Life */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">🏠</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                Small Joys
+              </h2>
+            </div>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              After marriage, their life was full of small joys — cooking together in the kitchen,
+              watching movies late at night, suddenly standing on the roof and getting drenched in
+              the rain.
+            </p>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              Kooki would occasionally play the guitar and sing, and Kriti would listen, fascinated.
+            </p>
+
+            {/* Life icons */}
+            <div className="flex items-center justify-center gap-4 py-2">
+              <span className="text-2xl">🍳</span>
+              <span className="text-rose-300 text-sm">·</span>
+              <span className="text-2xl">🎬</span>
+              <span className="text-rose-300 text-sm">·</span>
+              <span className="text-2xl">🌧️</span>
+              <span className="text-rose-300 text-sm">·</span>
+              <span className="text-2xl">🎸</span>
+            </div>
+          </section>
+
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-purple-200 to-transparent" />
+            <span className="text-purple-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-purple-200 to-transparent" />
+          </div>
+
+          {/* Scene 9 — Imperfect but Real */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">❤️</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                Not Perfect, But Real
+              </h2>
+            </div>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              Their love was not perfect — there would be fights, there would be arrogance.
+            </p>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              But every night would end with &ldquo;I love you.&rdquo;
+            </p>
+
+            {/* Closing sentiment */}
+            <div className="bg-gradient-to-r from-rose-50 to-purple-50 rounded-2xl p-6 border border-rose-100 text-center">
+              <p className="text-rose-500 font-semibold text-lg italic">
+                &ldquo;I love you.&rdquo;
+              </p>
+              <p className="text-gray-400 text-sm mt-2">— every single night</p>
+            </div>
+          </section>
+
           {/* Footer quote */}
           <div className="pt-4 text-center">
             <p className="text-rose-300 text-sm italic">
