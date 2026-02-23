@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "Kooki & Kriti — A College Love Story",
+  description: "A sweet story of two college students who meet by chance in a library.",
 };
 
 export default function RootLayout({
