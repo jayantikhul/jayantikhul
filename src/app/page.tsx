@@ -97,6 +97,94 @@ export default function Home() {
             </p>
           </section>
 
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+            <span className="text-rose-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+          </div>
+
+          {/* Scene 4 — Their Nature */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">🌿</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                Two Different Souls
+              </h2>
+            </div>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              <span className="font-semibold text-rose-500">Kooki</span> was quiet, but caring.{" "}
+              <span className="font-semibold text-purple-500">Kriti</span> was fickle, but very sincere.
+            </p>
+          </section>
+
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-purple-200 to-transparent" />
+            <span className="text-purple-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-purple-200 to-transparent" />
+          </div>
+
+          {/* Scene 5 — Rainy Afternoon */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">🌧️</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                A Rainy Afternoon
+              </h2>
+            </div>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              One rainy afternoon, Kriti said in a sad voice,
+            </p>
+
+            {/* Dialogue */}
+            <div className="bg-purple-50 rounded-2xl p-6 border border-purple-100 space-y-4">
+              <div className="flex items-start gap-3">
+                <span className="text-purple-400 font-bold text-sm mt-1">Kriti</span>
+                <p className="text-gray-600 italic">
+                  &ldquo;What if you ever forget me?&rdquo;
+                </p>
+              </div>
+              <div className="flex items-start gap-3">
+                <span className="text-rose-400 font-bold text-sm mt-1">Kooki</span>
+                <p className="text-gray-600 italic">
+                  &ldquo;I will forget you only if I forget to breathe.&rdquo;
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+            <span className="text-rose-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+          </div>
+
+          {/* Scene 6 — Distance */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">🏙️</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                Miles Apart, Hearts Together
+              </h2>
+            </div>
+            <p className="text-gray-700 leading-relaxed text-lg">
+              Time passed. College ended. The reality of life set in. Kooki moved to another city
+              for a job. Distance tried to build a wall between them, but daily video calls, short
+              letters and &ldquo;miss you&rdquo; messages broke that wall.
+            </p>
+
+            {/* Distance icons */}
+            <div className="flex items-center justify-center gap-4 py-2">
+              <span className="text-2xl">📹</span>
+              <span className="text-rose-300 text-sm">·</span>
+              <span className="text-2xl">✉️</span>
+              <span className="text-rose-300 text-sm">·</span>
+              <span className="text-2xl">💬</span>
+            </div>
+          </section>
+
           {/* Footer quote */}
           <div className="pt-4 text-center">
             <p className="text-rose-300 text-sm italic">
@@ -110,13 +198,13 @@ export default function Home() {
           <div className="bg-white/70 rounded-2xl p-5 text-center border border-rose-100 shadow-sm">
             <div className="text-3xl mb-2">🌙</div>
             <h3 className="font-bold text-rose-600 text-lg">Kooki</h3>
-            <p className="text-gray-500 text-sm mt-1">Shy, sweet-smiling</p>
+            <p className="text-gray-500 text-sm mt-1">Quiet, but caring</p>
             <p className="text-rose-300 text-xs mt-1 italic">Like Jungkook</p>
           </div>
           <div className="bg-white/70 rounded-2xl p-5 text-center border border-purple-100 shadow-sm">
             <div className="text-3xl mb-2">✨</div>
             <h3 className="font-bold text-purple-600 text-lg">Kriti</h3>
-            <p className="text-gray-500 text-sm mt-1">Lively, confident</p>
+            <p className="text-gray-500 text-sm mt-1">Fickle, but sincere</p>
             <p className="text-purple-300 text-xs mt-1 italic">Like Kriti Sanon</p>
           </div>
         </div>
