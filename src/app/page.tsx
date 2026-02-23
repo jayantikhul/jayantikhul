@@ -292,6 +292,39 @@ export default function Home() {
             </div>
           </section>
 
+          {/* Divider */}
+          <div className="flex items-center gap-4">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+            <span className="text-rose-300 text-xl">✦</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-rose-200 to-transparent" />
+          </div>
+
+          {/* Scene 10 — The Realisation */}
+          <section className="space-y-4">
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-2xl">🌱</span>
+              <h2 className="text-lg font-semibold text-rose-600 uppercase tracking-wide">
+                The Realisation
+              </h2>
+            </div>
+
+            {/* Poem */}
+            <div className="bg-gradient-to-br from-rose-50 via-pink-50 to-purple-50 rounded-2xl p-8 border border-rose-100 text-center space-y-3">
+              <p className="text-gray-700 leading-relaxed text-lg italic">
+                Finally, they understood —
+              </p>
+              <p className="text-gray-700 leading-relaxed text-lg italic">
+                Love is not just about romance,
+              </p>
+              <p className="text-gray-700 leading-relaxed text-lg italic">
+                Love is about being by each other&rsquo;s side,
+              </p>
+              <p className="text-rose-500 font-semibold leading-relaxed text-lg italic">
+                It grows deeper as the days go by.
+              </p>
+            </div>
+          </section>
+
           {/* Footer quote */}
           <div className="pt-4 text-center">
             <p className="text-rose-300 text-sm italic">

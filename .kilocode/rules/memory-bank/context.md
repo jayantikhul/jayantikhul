@@ -88,3 +88,4 @@ export async function GET() {
 | 2026-02-23 | Added Kooki & Kriti college love story page with styled narrative, dialogue, and character cards |
 | 2026-02-23 | Extended story with character traits, rainy afternoon dialogue, and post-college distance section |
 | 2026-02-23 | Added proposal scene, married life (cooking/movies/rain/guitar), and "I love you" ending |
+| 2026-02-23 | Added closing poem "The Realisation" — love grows deeper as the days go by |
